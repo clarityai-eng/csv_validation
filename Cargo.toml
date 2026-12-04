@@ -1,6 +1,6 @@
 [package]
 name = "csv_validation"
-version = "0.1.3"
+version = "0.1.4"
 edition = "2021"
 
 # See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
@@ -13,13 +13,13 @@ csv = "1.4.0"
 flate2 = "1.1.11"
 log = "0.4.35"
 # abi3-py310 makes the wheels forward-compatible with 3.11, 3.12 ...
-pyo3 = { version = "0.23.5", features = ["abi3-py310"] }
-pyo3-log = "0.12.4"
+pyo3 = { version = "0.30.1", features = ["abi3-py310"] }
+pyo3-log = "0.13.5"
 regex = "1.13.2"
 simple_logger = "5.2.0"
-yaml-rust2 = "0.10.4"
+yaml-rust2 = "0.13.2"
 serde = { version = "1.0.229", features = ["derive"] }
-redb = "3.1.3"
+redb = "5.0.1"
 tempfile = "3.27.0"
 
 [features]
